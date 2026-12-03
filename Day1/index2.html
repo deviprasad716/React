@@ -1,0 +1,21 @@
+<!-- Here we are using JavaScript to print the same heading by creating that heading in JS and appending it as a child to existing div inside of the body.. -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>React Day1</title>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script>
+            const root=document.getElementById("root");
+
+            const heading=document.createElement("h1");
+            heading.innerHTML="Hello from JavaScript!!";
+
+            root.append(heading);
+        </script>
+    </body>
+</html>
