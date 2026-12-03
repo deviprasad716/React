@@ -1,0 +1,26 @@
+{
+  "name": "day2",
+  "version": "1.0.0",
+  "description": "This is Dev learning React",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "(https://github.com/deviprasad716/React)"
+  },
+  "license": "ISC",
+  "author": "Dev",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browerslist":[
+    "last 2 versions"
+  ]
+}
