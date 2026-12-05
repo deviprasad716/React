@@ -1,0 +1,25 @@
+{
+  "name": "day3",
+  "version": "1.0.0",
+  "description": "Igniting an App",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "(https://github.com/deviprasad716/React)"
+  },
+  "license": "ISC",
+  "author": "Dev",
+  "type": "commonjs",
+  "scripts": {
+    "start":"parcel index.html",
+    "build":"parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
