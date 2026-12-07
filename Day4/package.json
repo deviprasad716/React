@@ -1,0 +1,24 @@
+{
+  "name": "day4",
+  "version": "1.0.0",
+  "description": "Day4 React Series",
+  "repository": {
+    "type": "git",
+    "url": "(https://github.com/deviprasad716/React)"
+  },
+  "license": "ISC",
+  "author": "Dev",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "start":"parcel index.html",
+    "build":"parcel build index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
